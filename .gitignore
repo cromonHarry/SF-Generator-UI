@@ -1,0 +1,12 @@
+# Streamlit secrets (never commit real keys)
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# Output files generated at runtime
+ap_model_*.json
+story_outline_*.txt
